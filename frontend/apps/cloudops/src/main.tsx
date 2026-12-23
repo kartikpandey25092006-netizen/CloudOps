@@ -17,7 +17,7 @@ function ConfigurationRequired() {
   return (
     <main className="app-container" style={{ display: 'grid', placeItems: 'center', minHeight: '100vh', padding: '2rem' }}>
       <section className="glass-panel" style={{ maxWidth: '560px', padding: '2rem' }}>
-        <h1>CloudOps sign-in is not configured</h1>
+        <h1 style={{ color: 'var(--text-primary)' }}>CloudOps sign-in is not configured</h1>
         <p style={{ color: 'var(--text-secondary)', lineHeight: 1.6 }}>
           This operator dashboard has no public mode. Configure the Cognito authority and public app client before signing in.
         </p>

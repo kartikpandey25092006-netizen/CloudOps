@@ -13,7 +13,8 @@
     "lint": "oxlint apps/storefront/src apps/cloudops/src",
     "preview:storefront": "vite preview --config apps/storefront/vite.config.ts --host 127.0.0.1 --port 4173",
     "preview:cloudops": "vite preview --config apps/cloudops/vite.config.ts --host 127.0.0.1 --port 4174",
-    "test:smoke": "node scripts/smoke-frontends.cjs"
+    "test:smoke": "node scripts/smoke-frontends.cjs",
+    "capture:screenshots": "node scripts/capture-readme-screenshots.cjs"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.0",

@@ -283,7 +283,7 @@ function App() {
       <div className="app-container" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', minHeight: '80vh' }}>
         <div className="glass-panel" style={{ padding: '3rem', textAlign: 'center', maxWidth: '480px', width: '100%' }}>
           <ShieldCheck size={48} color="var(--accent-blue)" style={{ marginBottom: '1rem' }} />
-          <h2>Authentication Required</h2>
+          <h2 style={{ color: 'var(--text-primary)' }}>Authentication Required</h2>
           <p style={{ color: 'var(--text-secondary)', margin: '1rem 0 2rem', lineHeight: '1.5' }}>
             Access to CloudOps infrastructure telemetry, health metrics, and automated remediation controls is restricted to authorized operators.
           </p>
